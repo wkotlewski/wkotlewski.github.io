@@ -14,7 +14,7 @@ const kids=[
   P("Southern California | +1 (909) 268-5698 | wkotlewski3@gmail.com"),
   P("linkedin.com/in/whitney-k-phd | wkotlewski.github.io | github.com/wkotlewski",{after:80}),
   H("SUMMARY"),
-  P("Product executive with 17+ years across experience design, research, and product leadership. Built teams bringing enterprise AI, data, and developer platforms to market since 2014 at companies with $1.4B+ in combined annual revenue.",{after:80}),
+  P("Product executive with 17+ years across experience design, research, and product leadership. Over the last 6 years as a leader, brought enterprise AI, data, and developer platforms to market at companies with $1.4B+ in combined annual revenue.",{after:80}),
   H("SKILLS"),
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
