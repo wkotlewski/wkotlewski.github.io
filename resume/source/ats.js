@@ -30,11 +30,11 @@ const kids=[
   ...job("Head of Product Design and Research","Slingshot Aerospace | Windsor, CO | 04/2024 - 04/2025",[
     "Established shared product and marketing design systems with ~240 tokens and 1,200+ reusable components; promoted to Senior Director of Product."]),
   ...job("Director of Product Design (Platform and Services)","Matterport | 04/2021 - 10/2023",[
-    "Set design direction for 8 platform experiences across web, marketplace, commerce, cloud, enterprise workflows, APIs, and SDKs.",
+    "Set design direction for 8 platform experiences across web, marketplace, commerce, cloud, enterprise workflows, APIs, and SDKs as post-IPO revenue grew from ~$111M to ~$158M.",
     "Scaled Design 8x and helped grow the broader org ~3x through hiring, budgeting, and org planning.",
     "Integrated AI/ML into 3D digital twin workflows and partnered with Marketing on customer journeys, positioning, and launches."]),
   ...job("Head of Experience Innovation and Special Programs","Esri | 12/2019 - 04/2021",[
-    "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs."]),
+    "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs as revenue grew from ~$1.1B to $1.3B+."]),
   ...job("Design Lead and Senior UX Architect","Esri | 10/2014 - 12/2019",[
     "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web; promoted to Head of Experience Innovation and Special Programs."]),
   ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
