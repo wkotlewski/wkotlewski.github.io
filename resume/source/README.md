@@ -1,0 +1,8 @@
+# Resume sources
+
+Edit these, then rebuild:
+
+- `resume.html` → main resume (`../../Whitney_Kotlewski_Resume_VP_Product.pdf`):
+  `node build-pdf.js "$PWD/resume.html" ../../Whitney_Kotlewski_Resume_VP_Product.pdf`
+- `ats.js` → Workday/ATS Word file (`../Whitney_Kotlewski_Resume_ATS.docx`):
+  `node ats.js ../Whitney_Kotlewski_Resume_ATS.docx`, then convert to PDF with LibreOffice.

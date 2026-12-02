@@ -1,0 +1,62 @@
+const fs=require('fs');
+const {Document,Packer,Paragraph,TextRun,AlignmentType,LevelFormat,BorderStyle,HeadingLevel}=require('docx');
+const F="Arial";
+const P=(text,o={})=>new Paragraph({spacing:{after:o.after??40},children:[new TextRun({text,bold:o.bold,font:F,size:o.size??21})]});
+const H=(t)=>new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun({text:t,font:F})],border:{bottom:{style:BorderStyle.SINGLE,size:6,color:"808080",space:2}}});
+const B=(t)=>new Paragraph({numbering:{reference:"b",level:0},spacing:{after:40},children:[new TextRun({text:t,font:F,size:21})]});
+const job=(title,line,bullets=[])=>[
+  new Paragraph({spacing:{before:160,after:0},keepNext:true,children:[new TextRun({text:title,bold:true,font:F,size:22})]}),
+  new Paragraph({spacing:{after:60},keepNext:bullets.length>0,children:[new TextRun({text:line,font:F,size:21})]}),
+  ...bullets.map(B)];
+const kids=[
+  new Paragraph({spacing:{after:40},children:[new TextRun({text:"Whitney Kotlewski, PhD",bold:true,font:F,size:32})]}),
+  P("Product Executive | Enterprise Platforms, AI & Data",{bold:true}),
+  P("Southern California | +1 (909) 268-5698 | wkotlewski3@gmail.com"),
+  P("linkedin.com/in/whitney-k-phd | wkotlewski.github.io | github.com/wkotlewski",{after:80}),
+  H("SUMMARY"),
+  P("Product executive with 17+ years across experience design, research, and product leadership. Build teams and bring enterprise AI, data, and developer platforms to market.",{after:80}),
+  H("SKILLS"),
+  P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
+  H("EXPERIENCE"),
+  ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2026 - Present",[
+    "Own enterprise portfolio strategy, roadmaps, pricing, and packaging. Report to the CTO and partner with Engineering and Sales on launches and strategic deals.",
+    "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
+    "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, and data.",
+    "Established biweekly releases with Engineering. Shipped sensor-network metrics for operators and API health metrics for developers.",
+    "Led experience design for TALOS AI (training and wargaming) and the Office of Space Commerce's new Space Traffic Coordination front end.",
+    "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions."]),
+  ...job("Senior Director of Product","Slingshot Aerospace | Windsor, CO | 04/2025 - 04/2026",[
+    "Rebuilt the product function into a multi-discipline organization across product management, design, research, customer experience, partnerships, and data; promoted to Vice President of Product."]),
+  ...job("Head of Product Design and Research","Slingshot Aerospace | Windsor, CO | 04/2024 - 04/2025",[
+    "Established shared product and marketing design systems with ~240 tokens and 1,200+ reusable components; promoted to Senior Director of Product."]),
+  ...job("Director of Product Design (Platform and Services)","Matterport | 04/2021 - 10/2023",[
+    "Set design direction for 8 platform experiences across web, marketplace, commerce, cloud, enterprise workflows, APIs, and SDKs.",
+    "Scaled Design 8x and helped grow the broader org ~3x through hiring, budgeting, and org planning.",
+    "Integrated AI/ML into 3D digital twin workflows and partnered with Marketing on customer journeys, positioning, and launches."]),
+  ...job("Head of Experience Innovation and Special Programs","Esri | 12/2019 - 04/2021",[
+    "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs."]),
+  ...job("Design Lead and Senior UX Architect","Esri | 10/2014 - 12/2019",[
+    "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web; promoted to Head of Experience Innovation and Special Programs."]),
+  ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
+    "Founded and teach the Design for Good Incubator, coaching student teams from discovery through prototyping."]),
+  ...job("Executive Design Advisor and Advisory Board Member","Sonara | 07/2022 - 10/2023",[
+    "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases."]),
+  ...job("Co-Founder and Director","Black Girls MAPP | 02/2019 - 05/2021",[
+    "Built a 150+ person civic tech initiative that delivered 59 apps and 10 civic products. 2021 AAG Diversity and Inclusion Award."]),
+  ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
+    "Led research on the insurance customer experience and consulted on ways to improve it."]),
+  ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
+    "Led experience design projects, taught students, and conducted research in a university setting."]),
+  ...job("Media, Web, and Print Designer","Freelance | 04/2009 - 07/2013",[
+    "Designed websites, digital media, and print materials for multiple clients."]),
+  H("EDUCATION"),
+  ...job("Claremont Graduate University","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
+  ...job("Indiana University-Purdue University Indianapolis (IUPUI)","Master of Science (MS), Informatics | 2013"),
+  ...job("Rensselaer Polytechnic Institute","Master of Science (MS), Human-Computer Interaction | 2010"),
+  ...job("Rensselaer Polytechnic Institute","Bachelor of Science (BS), Electronic Media, Arts and Communications | 2010"),
+];
+const doc=new Document({creator:"Whitney Kotlewski",title:"Whitney Kotlewski Resume",
+  styles:{default:{document:{run:{font:F,size:21}}},paragraphStyles:[{id:"Heading1",name:"Heading 1",basedOn:"Normal",next:"Normal",quickFormat:true,run:{font:F,size:24,bold:true},paragraph:{spacing:{before:200,after:80},keepNext:true}}]},
+  numbering:{config:[{reference:"b",levels:[{level:0,format:LevelFormat.BULLET,text:"•",alignment:AlignmentType.LEFT,style:{paragraph:{indent:{left:360,hanging:240}}}}]}]},
+  sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1008,bottom:1008,left:1080,right:1080}}},children:kids}]});
+Packer.toBuffer(doc).then(b=>{fs.writeFileSync(process.argv[2],b);console.log('ok')});
