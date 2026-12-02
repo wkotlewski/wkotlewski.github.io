@@ -19,7 +19,7 @@ const kids=[
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
   ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2026 - Present",[
-    "Own enterprise portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO. Partnered with Sales on demos and deals through ~$124M in capital raised and $96M+ in U.S. Space Force awards, including a company-record $69.2M Phase III contract.",
+    "Own portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO, through ~$124M raised and $96M+ in U.S. Space Force awards, including a record $69.2M Phase III contract.",
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
     "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, and data.",
     "Established biweekly releases with Engineering. Shipped sensor-network metrics for operators and API health metrics for developers.",
