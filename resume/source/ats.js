@@ -23,7 +23,7 @@ const kids=[
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
     "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, and data.",
     "Established biweekly releases with Engineering. Shipped sensor-network metrics for operators and API health metrics for developers.",
-    "Led experience design for TALOS AI (training and wargaming) and the Office of Space Commerce's new Space Traffic Coordination front end.",
+    "Led experience design for TALOS AI for training and wargaming ($27M U.S. Space Force contract) and the Office of Space Commerce's new Space Traffic Coordination (TraCSS) front end (up to $13.3M NOAA contract).",
     "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions."]),
   ...job("Senior Director of Product","Slingshot Aerospace | Windsor, CO | 04/2025 - 04/2026",[
     "Rebuilt the product function into a multi-discipline organization across product management, design, research, customer experience, partnerships, and data; promoted to Vice President of Product."]),
