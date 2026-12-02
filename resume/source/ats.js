@@ -19,11 +19,11 @@ const kids=[
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
   ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2026 - Present",[
-    "Own portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO, through ~$124M raised and $96M+ in U.S. Space Force awards, including a record $69.2M Phase III contract.",
+    "Own enterprise portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO.",
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
     "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, and data.",
     "Established biweekly releases with Engineering. Shipped sensor-network metrics for operators and API health metrics for developers.",
-    "Led experience design for TALOS AI training and wargaming (U.S. Space Force and Army; $27M award) and the Office of Space Commerce's net-new Space Traffic Coordination front end ($13.3M award).",
+    "Led experience design for TALOS AI training and wargaming (U.S. Space Force and Army, $27M) and the Office of Space Commerce's net-new Space Traffic Coordination front end ($13.3M), during a tenure with $96M+ in Space Force awards, a record $69.2M Phase III, and ~$124M raised.",
     "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions."]),
   ...job("Senior Director of Product","Slingshot Aerospace | Windsor, CO | 04/2025 - 04/2026",[
     "Rebuilt the product function into a multi-discipline organization across product management, design, research, customer experience, partnerships, and data; promoted to Vice President of Product."]),
