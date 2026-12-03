@@ -18,31 +18,28 @@ const kids=[
   H("SKILLS"),
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
-  ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2026 - Present",[
+  ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2024 - Present",[
+    "Brought in to build and lead Product Design and Research, then expanded into product leadership and partnerships, overseeing product management and front-end design technology.",
     "Own enterprise portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO.",
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
-    "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, and data.",
+    "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, partnerships, and data.",
     "Established biweekly releases with Engineering. Shipped sensor-network metrics for operators and API health metrics for developers.",
     "Led experience design for TALOS AI training and wargaming (U.S. Space Force and Army) and the Office of Space Commerce's net-new Space Traffic Coordination front end, during a tenure with $230M+ in capital raised and government contract awards.",
-    "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions."]),
-  ...job("Senior Director of Product","Slingshot Aerospace | Windsor, CO | 04/2025 - 04/2026",[
-    "Rebuilt the product function into a multi-discipline organization across product management, design, research, customer experience, partnerships, and data; promoted to Vice President of Product."]),
-  ...job("Head of Product Design and Research","Slingshot Aerospace | Windsor, CO | 04/2024 - 04/2025",[
-    "Established shared product and marketing design systems with ~240 tokens and 1,200+ reusable components; promoted to Senior Director of Product."]),
+    "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions.",
+    "Established shared product and marketing design systems with ~240 tokens and 1,200+ reusable components."]),
   ...job("Director of Product Design (Platform and Services)","Matterport | 04/2021 - 10/2023",[
     "Set design direction for 8 platform experiences across web, marketplace, commerce, cloud, enterprise workflows, APIs, and SDKs as post-IPO revenue grew from ~$111M to ~$158M.",
     "Scaled Design 8x and helped grow the broader org ~3x through hiring, budgeting, and org planning.",
     "Integrated AI/ML into 3D digital twin workflows and partnered with Marketing on customer journeys, positioning, and launches."]),
-  ...job("Head of Experience Innovation and Special Programs","Esri | 12/2019 - 04/2021",[
-    "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs as revenue grew from ~$1.1B to $1.3B+."]),
-  ...job("Design Lead and Senior UX Architect","Esri | 10/2014 - 12/2019",[
-    "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web; promoted to Head of Experience Innovation and Special Programs."]),
+  ...job("Head of Experience Innovation and Special Programs","Esri | 10/2014 - 04/2021",[
+    "Brought in as Design Lead and Senior UX Architect, then expanded to lead Experience Innovation and Special Programs.",
+    "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs as revenue grew from ~$1.1B to $1.3B+.",
+    "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web.",
+    "Co-founded and directed Black Girls MAPP (02/2019 - 05/2021), a 150+ person civic tech initiative that delivered 59 apps and 10 civic products; 2021 AAG Diversity and Inclusion Award."]),
   ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
     "Founded and teach the Design for Good Incubator, coaching student teams from discovery through prototyping."]),
   ...job("Executive Design Advisor and Advisory Board Member","Sonara | 07/2022 - 10/2023",[
     "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases."]),
-  ...job("Co-Founder and Director","Black Girls MAPP | 02/2019 - 05/2021",[
-    "Built a 150+ person civic tech initiative that delivered 59 apps and 10 civic products. 2021 AAG Diversity and Inclusion Award."]),
   ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
     "Led research on the insurance customer experience and consulted on ways to improve it."]),
   ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
