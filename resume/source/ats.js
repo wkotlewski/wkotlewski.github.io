@@ -19,7 +19,7 @@ const kids=[
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
   ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2024 - Present",[
-    "Promoted from Head of Product Design and Research (04/2024 - 04/2025) to Senior Director of Product (04/2025 - 04/2026) to Vice President of Product (04/2026 - Present).",
+    "Brought in to build and lead Product Design and Research in 2024, then expanded to lead all of Product as Senior Director in 2025 and Vice President in 2026.",
     "Own enterprise portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO.",
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
     "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, partnerships, and data.",
@@ -32,7 +32,7 @@ const kids=[
     "Scaled Design 8x and helped grow the broader org ~3x through hiring, budgeting, and org planning.",
     "Integrated AI/ML into 3D digital twin workflows and partnered with Marketing on customer journeys, positioning, and launches."]),
   ...job("Head of Experience Innovation and Special Programs","Esri | 10/2014 - 04/2021",[
-    "Promoted from Design Lead and Senior UX Architect (10/2014 - 12/2019) to Head of Experience Innovation and Special Programs (12/2019 - 04/2021).",
+    "Brought in as Design Lead and Senior UX Architect, then expanded to lead Experience Innovation and Special Programs.",
     "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs as revenue grew from ~$1.1B to $1.3B+.",
     "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web.",
     "Co-founded and directed Black Girls MAPP (02/2019 - 05/2021), a 150+ person civic tech initiative that delivered 59 apps and 10 civic products; 2021 AAG Diversity and Inclusion Award."]),
