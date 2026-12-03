@@ -19,7 +19,7 @@ const kids=[
   P("Portfolio strategy, Pricing and packaging, Go-to-market, Platform roadmaps, Developer APIs and SDKs, AI workflows, AI strategy, Enterprise platforms, Product management, Product design, User research, Design systems, Organizational leadership, Hiring and budgeting, GIS",{after:80}),
   H("EXPERIENCE"),
   ...job("Vice President of Product","Slingshot Aerospace | Windsor, CO | 04/2024 - Present",[
-    "Brought in to build and lead Product Design and Research, then expanded into product leadership and partnerships, overseeing product management and front-end design technology.",
+    "Brought in to lead Product Design and Research, then expanded into product leadership and partnerships, overseeing product management and front-end design technology.",
     "Own enterprise portfolio strategy, roadmaps, pricing, and packaging, reporting to the CTO.",
     "Launched Slingshot Portal in 2 months, unifying commercial and government workflows. Its user base grew 3x in four months after general availability.",
     "Scaled the product organization ~6x in the U.S. and U.K., spanning product management, strategy, design, research, customer experience, partnerships, and data.",
