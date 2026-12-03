@@ -43,7 +43,7 @@ const kids=[
     "Helped attract design talent and connected the company with design agencies.",
     "Sonara was acquired by BOLD in 2024."]),
   ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
-    "Led research on the insurance customer experience and consulted on ways to improve it."]),
+    "Led customer experience research and consulted on improving processes and software experiences for insurance customers."]),
   ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
     "Led experience design projects, taught students, and conducted research in a university setting."]),
   ...job("Media, Web, and Print Designer","Freelance | 04/2009 - 07/2013",[
