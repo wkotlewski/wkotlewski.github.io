@@ -39,13 +39,15 @@ const kids=[
   ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
     "Founded and co-teach the Design for Good Incubator, where student teams use user-centered design to build solutions for the UN Sustainable Development Goals, from ideation and prototyping to IP strategy and investor pitch."]),
   ...job("Executive Design Advisor and Advisory Board Member","Sonara | 07/2022 - 10/2023",[
-    "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases."]),
+    "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases (from ~50 to ~4,000).",
+    "Helped attract design talent and connected the company with design agencies.",
+    "Sonara was acquired by BOLD in 2024."]),
   ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
-    "Led research on the insurance customer experience and consulted on ways to improve it."]),
+    "Led customer experience research and consulted on improving processes and software experiences for insurance customers."]),
   ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
     "Led experience design projects, taught students, and conducted research in a university setting."]),
   ...job("Media, Web, and Print Designer","Freelance | 04/2009 - 07/2013",[
-    "Designed websites, digital media, and print materials for multiple clients."]),
+    "Designed websites, digital media, and print materials for clients including City of Upland Planning, SaiTech Inc., and South Coast AQMD."]),
   H("EDUCATION"),
   ...job("Claremont Graduate University","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
   ...job("Indiana University-Purdue University Indianapolis (IUPUI)","Master of Science (MS), Informatics | 2013"),
