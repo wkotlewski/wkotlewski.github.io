@@ -37,7 +37,7 @@ const kids=[
     "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web.",
     "Co-founded and directed Black Girls MAPP (02/2019 - 05/2021), a 150+ person civic tech initiative that delivered 59 apps and 10 civic products; 2021 AAG Diversity and Inclusion Award."]),
   ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
-    "Founded and teach the Design for Good Incubator, coaching student teams from discovery through prototyping."]),
+    "Founded and co-teach the Design for Good Incubator, where student teams use user-centered design to build solutions for the UN Sustainable Development Goals, from ideation and prototyping to IP strategy and investor pitch."]),
   ...job("Executive Design Advisor and Advisory Board Member","Sonara | 07/2022 - 10/2023",[
     "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases."]),
   ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
