@@ -47,7 +47,7 @@ const kids=[
   ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
     "Led experience design projects, taught students, and conducted research in a university setting."]),
   ...job("Media, Web, and Print Designer","Freelance | 04/2009 - 07/2013",[
-    "Designed websites, digital media, and print materials for multiple clients."]),
+    "Designed websites, digital media, and print materials for clients including City of Upland Planning, SaiTech Inc., and South Coast AQMD."]),
   H("EDUCATION"),
   ...job("Claremont Graduate University","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
   ...job("Indiana University-Purdue University Indianapolis (IUPUI)","Master of Science (MS), Informatics | 2013"),
