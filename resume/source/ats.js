@@ -49,10 +49,10 @@ const kids=[
   ...job("Media, Web, and Print Designer","Freelance | Southern California | 04/2009 - 07/2013",[
     "Designed websites, digital media, and print materials for clients including City of Upland Planning, SaiTech Inc., and South Coast AQMD."]),
   H("EDUCATION"),
-  ...job("Claremont Graduate University | Claremont, CA","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
-  ...job("Indiana University-Purdue University Indianapolis (IUPUI) | Indianapolis, IN","Master of Science (MS), Informatics | 2013"),
-  ...job("Rensselaer Polytechnic Institute | Troy, NY","Master of Science (MS), Human-Computer Interaction | 2010"),
-  ...job("Rensselaer Polytechnic Institute | Troy, NY","Bachelor of Science (BS), Electronic Media, Arts and Communications | 2010"),
+  ...job("Claremont Graduate University | Claremont, CA","Doctor of Philosophy (PhD), Information Systems and Technology | 08/2017 - 07/2024",["Research in AI and data visualization."]),
+  ...job("Indiana University-Purdue University Indianapolis (IUPUI) | Indianapolis, IN","Master of Science (MS), Informatics | 08/2010 - 07/2013"),
+  ...job("Rensselaer Polytechnic Institute | Troy, NY","Master of Science (MS), Human-Computer Interaction | 08/2009 - 07/2010"),
+  ...job("Rensselaer Polytechnic Institute | Troy, NY","Bachelor of Science (BS), Electronic Media, Arts and Communications | 08/2005 - 07/2010"),
 ];
 const doc=new Document({creator:"Whitney Kotlewski",title:"Whitney Kotlewski Resume",
   styles:{default:{document:{run:{font:F,size:21}}},paragraphStyles:[{id:"Heading1",name:"Heading 1",basedOn:"Normal",next:"Normal",quickFormat:true,run:{font:F,size:24,bold:true},paragraph:{spacing:{before:200,after:80},keepNext:true}}]},
