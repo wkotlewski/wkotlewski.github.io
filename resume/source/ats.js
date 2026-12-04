@@ -27,32 +27,32 @@ const kids=[
     "Led experience design for TALOS AI training and wargaming (U.S. Space Force and Army) and the Office of Space Commerce's net-new Space Traffic Coordination front end, during a tenure with $230M+ in capital raised and government contract awards.",
     "Built Product Superbase, an AI knowledge base linking 25,000+ research, sales, market, and usage sources to roadmap decisions.",
     "Established shared product and marketing design systems with ~240 tokens and 1,200+ reusable components."]),
-  ...job("Director of Product Design (Platform and Services)","Matterport | 04/2021 - 10/2023",[
+  ...job("Director of Product Design (Platform and Services)","Matterport | Sunnyvale, CA | 04/2021 - 10/2023",[
     "Set design direction for 8 platform experiences across web, marketplace, commerce, cloud, enterprise workflows, APIs, and SDKs as post-IPO revenue grew from ~$111M to ~$158M.",
     "Scaled Design 8x and helped grow the broader org ~3x through hiring, budgeting, and org planning.",
     "Integrated AI/ML into 3D digital twin workflows and partnered with Marketing on customer journeys, positioning, and launches."]),
-  ...job("Head of Experience Innovation and Special Programs","Esri | 10/2014 - 04/2021",[
+  ...job("Head of Experience Innovation and Special Programs","Esri | Redlands, CA | 10/2014 - 04/2021",[
     "Brought in as Design Lead and Senior UX Architect, then expanded to lead Experience Innovation and Special Programs.",
     "Led a 5-person design team and experience design initiatives across geospatial analytics, drone mapping, navigation, and developer APIs and SDKs as revenue grew from ~$1.1B to $1.3B+.",
     "Served as experience architect and design lead for ArcGIS Insights, bringing spatial analysis and visualization to the web.",
     "Co-founded and directed Black Girls MAPP (02/2019 - 05/2021), a 150+ person civic tech initiative that delivered 59 apps and 10 civic products; 2021 AAG Diversity and Inclusion Award."]),
-  ...job("Adjunct Professor","Claremont Graduate University | 08/2024 - Present",[
+  ...job("Adjunct Professor","Claremont Graduate University | Claremont, CA | 08/2024 - Present",[
     "Founded and co-teach the Design for Good Incubator, where student teams use user-centered design to build solutions for the UN Sustainable Development Goals, from ideation and prototyping to IP strategy and investor pitch."]),
-  ...job("Executive Design Advisor and Advisory Board Member","Sonara | 07/2022 - 10/2023",[
+  ...job("Executive Design Advisor and Advisory Board Member","Sonara | Remote | 07/2022 - 10/2023",[
     "Advised the CEO and CIO on product experience and operations, contributing to ~80x growth in subscription purchases (from ~50 to ~4,000).",
     "Helped attract design talent and connected the company with design agencies.",
     "Sonara was acquired by BOLD in 2024."]),
-  ...job("Customer Experience Lead and Research Consultant","Pacific Life | 02/2014 - 10/2014",[
+  ...job("Customer Experience Lead and Research Consultant","Pacific Life | Newport Beach, CA | 02/2014 - 10/2014",[
     "Led customer experience research and consulted on improving processes and software experiences for insurance customers."]),
-  ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | 07/2010 - 07/2013",[
+  ...job("UX Design Lead, Instructor, and Researcher","Indiana University-Purdue University Indianapolis (IUPUI) | Indianapolis, IN | 07/2010 - 07/2013",[
     "Led experience design projects, taught students, and conducted research in a university setting."]),
-  ...job("Media, Web, and Print Designer","Freelance | 04/2009 - 07/2013",[
+  ...job("Media, Web, and Print Designer","Freelance | Southern California | 04/2009 - 07/2013",[
     "Designed websites, digital media, and print materials for clients including City of Upland Planning, SaiTech Inc., and South Coast AQMD."]),
   H("EDUCATION"),
-  ...job("Claremont Graduate University","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
-  ...job("Indiana University-Purdue University Indianapolis (IUPUI)","Master of Science (MS), Informatics | 2013"),
-  ...job("Rensselaer Polytechnic Institute","Master of Science (MS), Human-Computer Interaction | 2010"),
-  ...job("Rensselaer Polytechnic Institute","Bachelor of Science (BS), Electronic Media, Arts and Communications | 2010"),
+  ...job("Claremont Graduate University | Claremont, CA","Doctor of Philosophy (PhD), Information Systems and Technology | 2024",["Research in AI and data visualization."]),
+  ...job("Indiana University-Purdue University Indianapolis (IUPUI) | Indianapolis, IN","Master of Science (MS), Informatics | 2013"),
+  ...job("Rensselaer Polytechnic Institute | Troy, NY","Master of Science (MS), Human-Computer Interaction | 2010"),
+  ...job("Rensselaer Polytechnic Institute | Troy, NY","Bachelor of Science (BS), Electronic Media, Arts and Communications | 2010"),
 ];
 const doc=new Document({creator:"Whitney Kotlewski",title:"Whitney Kotlewski Resume",
   styles:{default:{document:{run:{font:F,size:21}}},paragraphStyles:[{id:"Heading1",name:"Heading 1",basedOn:"Normal",next:"Normal",quickFormat:true,run:{font:F,size:24,bold:true},paragraph:{spacing:{before:200,after:80},keepNext:true}}]},
