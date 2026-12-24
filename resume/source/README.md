@@ -7,7 +7,7 @@ Edit these, then rebuild:
 - `cover-letter.html` → cover letter (`../Whitney_Kotlewski_Cover_Letter.pdf`):
   `node build-pdf.js "$PWD/cover-letter.html" ../Whitney_Kotlewski_Cover_Letter.pdf`
 - `cv.html` → academic CV (`../Whitney_Kotlewski_CV.pdf`):
-  `node build-pdf.js "$PWD/cv.html" ../Whitney_Kotlewski_CV.pdf`
+  `node build-pdf.js "$PWD/cv.html" ../Whitney_Kotlewski_CV.pdf "Whitney Kotlewski, PhD | Curriculum Vitae"` (the last argument adds the footer with page numbers)
 - `ats.js` → Workday/ATS Word file (`../Whitney_Kotlewski_Resume_ATS.docx`):
   `node ats.js ../Whitney_Kotlewski_Resume_ATS.docx`, then convert to PDF with LibreOffice.
 
