@@ -10,3 +10,7 @@ Edit these, then rebuild:
   `node build-pdf.js "$PWD/cv.html" ../Whitney_Kotlewski_CV.pdf`
 - `ats.js` → Workday/ATS Word file (`../Whitney_Kotlewski_Resume_ATS.docx`):
   `node ats.js ../Whitney_Kotlewski_Resume_ATS.docx`, then convert to PDF with LibreOffice.
+
+## References
+
+References lists contain other people's contact details, so they are kept in the private `wkotlewski/purple-rain` repo under `references/`, not here.
